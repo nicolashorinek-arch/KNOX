@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KNOX | Chrániče na zuby pre športovcov</title>
+
+<style>
+:root {
+  --black: #0b0b0b;
+  --red: #e10600;
+  --gray: #f5f5f5;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--black);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--black);
+  color: var(--white);
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: var(--white);
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+section {
+  padding: 80px 8%;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+  url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438") center/cover;
+  color: var(--white);
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+
+.btn {
+  background: var(--red);
+  color: var(--white);
+  padding: 15px 35px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.gray {
+  background: var(--gray);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3 {
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.step {
+  flex: 1;
+  min-width: 200px;
+  background: var(--white);
+  padding: 30px;
+  border-left: 5px solid var(--red);
+}
+
+footer {
+  background: var(--black);
+  color: var(--white);
+  padding: 40px 8%;
+  text-align: center;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 34px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>KNOX</h1>
+  <nav>
+    <a href="#produkt">Produkt</a>
+    <a href="#ako">Ako to funguje</a>
+    <a href="#o-nas">O nás</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Chrániče na zuby pre športovcov</h2>
+  <p>Maximálna ochrana. Komfort. Výkon bez kompromisov.</p>
+  <a href="#produkt" class="btn">Objednať chránič</a>
+</section>
+
+<section id="produkt">
+  <h2>Naše produkty</h2>
+  <br>
+  <div class="grid">
+    <div class="card">
+      <h3>KNOX Core</h3>
+      <p>Základný chránič pre amatérskych športovcov.</p>
+      <p class="price">49 €</p>
+    </div>
+
+    <div class="card">
+      <h3>KNOX Pro</h3>
+      <p>Prémiová ochrana pre kontaktné športy.</p>
+      <p class="price">79 €</p>
+    </div>
+
+    <div class="card">
+      <h3>KNOX Elite</h3>
+      <p>Individuálny chránič pre profesionálov.</p>
+      <p class="price">119 €</p>
+    </div>
+  </div>
+</section>
+
+<section id="ako" class="gray">
+  <h2>Ako to funguje</h2>
+  <br>
+  <div class="steps">
+    <div class="step">
+      <h3>1. Objednávka</h3>
+      <p>Vyberieš si chránič online.</p>
+    </div>
+    <div class="step">
+      <h3>2. Odtlačok</h3>
+      <p>Pošleme ti set na odtlačok zubov.</p>
+    </div>
+    <div class="step">
+      <h3>3. Výroba</h3>
+      <p>Vyrobíme chránič presne pre teba.</p>
+    </div>
+    <div class="step">
+      <h3>4. Ochrana</h3>
+      <p>Športuj bezpečne a naplno.</p>
+    </div>
+  </div>
+</section>
+
+<section id="o-nas">
+  <h2>O značke KNOX</h2>
+  <p>
+    KNOX vznikol z potreby priniesť športovcom chrániče na zuby,
+    ktoré skutočne chránia a zároveň neobmedzujú výkon.
+    Spolupracujeme so športovcami, trénermi a odborníkmi.
+  </p>
+</section>
+
+<section id="kontakt" class="gray">
+  <h2>Kontakt</h2>
+  <p><strong>Email:</strong> info@knoxguard.sk</p>
+  <p><strong>Instagram:</strong> @knoxguard</p>
+  <p><strong>Vyrobené v EÚ</strong></p>
+</section>
+
+<footer>
+  <p>© 2025 KNOX. Všetky práva vyhradené.</p>
+  <p>Chráň to najcennejšie. Chráň svoj úsmev.</p>
+</footer>
+
+</body>
+</html>
+
